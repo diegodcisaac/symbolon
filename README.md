@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Sýmbolon e a frase: A IA compara o que a marca diz ser com o que ela publica e mostra as diferenças. À direita, a ursa Chocolat, sentada, segura as duas metades de um disco de argila quebrado, com uma fita vermelha no chão">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Sýmbolon e a frase: A IA compara o posicionamento com o que a marca publica e identifica os desvios. À direita, a ursa Chocolat, sentada, segura as duas metades de um disco de argila quebrado, com uma fita vermelha no chão">
 </picture>
 
 # Sýmbolon: o que a marca diz e o que ela publica
