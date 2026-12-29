@@ -1,0 +1,21 @@
+{
+  "name": "symbolon",
+  "description": "Compare o que a sua marca diz ser com o que ela publica, veja onde os dois não combinam e decida o que fazer.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "homepage": "https://github.com/diegodcisaac/symbolon",
+  "repository": "https://github.com/diegodcisaac/symbolon",
+  "license": "MIT AND Apache-2.0",
+  "keywords": [
+    "marca",
+    "posicionamento",
+    "guia-de-marca",
+    "consistencia",
+    "marketing",
+    "brand-drift",
+    "brand-consistency"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "symbolon",
+  "owner": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "metadata": {
+    "description": "Compare o que a sua marca diz ser com o que ela publica, veja onde os dois não combinam e decida o que fazer.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "symbolon",
+      "source": "./",
+      "description": "Compare o que a sua marca diz ser com o que ela publica, veja onde os dois não combinam e decida o que fazer.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Diego Isaac"
+      },
+      "license": "MIT AND Apache-2.0",
+      "category": "productivity",
+      "keywords": [
+        "marca",
+        "posicionamento",
+        "guia-de-marca",
+        "consistencia",
+        "marketing",
+        "brand-drift",
+        "brand-consistency"
+      ]
+    }
+  ]
+}
