@@ -5,34 +5,19 @@
 
 # Sýmbolon: o que a marca diz e o que ela publica
 
-**Compare o que a sua marca diz ser com o que ela publica, veja onde os dois não combinam e decida o que fazer.**
+**Compare o posicionamento da marca com o que ela publica, identifique os desvios e decida o tratamento de cada um.**
 
 [English version](README.en.md)
 
-O guia diz uma coisa. O site, os posts e as respostas a clientes vão dizendo outra, e ninguém decidiu isso. Você cola os dois na conversa. A IA mostra só as diferenças, com o trecho de cada lado, e ajuda a escolher entre mudar a peça, atualizar o combinado ou aceitar e anotar o motivo.
+O guia define uma marca. Com o tempo, o site, as publicações e as respostas a clientes passam a apresentar outra, sem que ninguém tenha decidido essa mudança.
 
-Serve para quem cuida do próprio negócio e para quem trabalha com marcas de outras pessoas. Não precisa ter guia: uma frase sobre a marca já basta para começar.
+O Sýmbolon é uma skill, um pacote de instruções para agentes de IA, que compara os dois conjuntos. A IA mostra apenas as diferenças, com o trecho de cada lado, e ajuda você a escolher entre corrigir a peça, atualizar o posicionamento ou aceitar a diferença e registrar o motivo.
 
-Uma skill é um conjunto de instruções que ensina a IA a fazer um trabalho.
+O método atende empresas que cuidam da própria marca e profissionais que trabalham com marcas de clientes. Um guia formal é dispensável: uma frase sobre a marca basta para começar.
 
-## Por que Sýmbolon
+## Exemplo
 
-Na Grécia antiga, duas pessoas partiam um osso ou uma moeda, e cada uma guardava a sua metade. Quando se encontravam de novo, juntar as metades provava o acordo. Aqui, uma metade é o que a marca combinou ser. A outra é o que está no ar. A ligação com marca é interpretação nossa.
-
-## Experimente
-
-Copie um destes e complete com o seu caso:
-
-- "A minha marca quer ser [frase]. Estes são os últimos posts. Combina?"
-- "Este é o nosso guia, e este é o site. Onde eles não batem?"
-- "Estas são as respostas que demos a clientes. Parecem a nossa marca?"
-- "Faz dois anos que não mexemos no posicionamento. Ele ainda vale?"
-
-De oito a doze peças, de lugares diferentes, já mostram bastante. Antes de enviar, tire nomes, telefones e o que for confidencial.
-
-## Veja funcionando
-
-A dona de uma academia diz que ela é "para quem nunca se deu bem em academia". O caso é inventado.
+A dona de uma academia diz que ela é "para quem nunca se deu bem em academia". O caso é fictício.
 
 > **Combinado:** "Ninguém fica sozinho no primeiro dia."
 >
@@ -40,35 +25,46 @@ A dona de uma academia diz que ela é "para quem nunca se deu bem em academia". 
 >
 > **A resposta que saiu:** "Os planos começam em R$ 99. Quer que eu mande o link da matrícula?"
 
-Essa foi a primeira diferença da lista, porque aconteceu com a pessoa para quem a academia existe. Leia [o caso inteiro](skills/symbolon/exemplos/academia-sem-guia.md), com as decisões da dona, ou [um caso com guia](skills/symbolon/exemplos/moveis-com-guia.md), em que uma das diferenças era de propósito.
+Essa diferença encabeça a lista porque ocorreu com o público prioritário da academia. O [caso completo](skills/symbolon/exemplos/academia-sem-guia.md) traz as decisões da dona. Um [segundo caso, com guia](skills/symbolon/exemplos/moveis-com-guia.md), inclui uma diferença intencional.
 
-## O que você recebe
+## Entregas
 
 <img src="assets/chocolat-cena.jpg" alt="Chocolat, sentada, segura um disco de argila com as duas metades juntas, amarradas por uma fita vermelha. À esquerda, cinco discos coloridos partidos no chão">
 
-1. As diferenças, da mais importante para a menos, com o trecho dos dois lados.
-2. O tipo de cada uma: algo que falta, que contraria, que sobra ou duas peças que se desencontram.
-3. Se foi escolha de alguém, se já estava decidido e falta publicar, ou se ninguém registrou o motivo.
-4. Uma proposta para cada, e uma versão nova da peça mais urgente.
-5. Depois que você decide, a lista de decisões para guardar com o guia.
+1. As diferenças em ordem de importância, com o trecho dos dois lados.
+2. A classificação de cada uma: ausência, contradição, excesso ou desencontro entre duas peças.
+3. A situação de cada uma: escolha deliberada, decisão ainda não publicada ou motivo sem registro.
+4. Uma proposta de tratamento para cada diferença e uma nova versão da peça mais urgente.
+5. A lista das decisões que você tomar, para arquivar com o guia.
 
-## O que ela não faz
+## Como usar
 
-- **Não trata diferença como erro.** Às vezes é o guia que ficou velho.
-- **Não dá nota para a marca.** Algumas peças não sustentam uma porcentagem.
-- **Não sabe se a marca cumpre o que promete.** Ela lê o que foi publicado, e não o que acontece na loja.
-- **Não muda nada sozinha.** As decisões são suas.
+Informe como a marca se define, cole as peças e adapte um destes pedidos:
+
+- "A minha marca quer ser [frase]. Estes são os últimos posts. Combina?"
+- "Este é o nosso guia, e este é o site. Onde eles não batem?"
+- "Estas são as respostas que demos a clientes. Parecem a nossa marca?"
+- "Faz dois anos que não mexemos no posicionamento. Ele ainda vale?"
+
+De oito a doze peças, de canais diferentes, já formam uma boa amostra. Antes de enviar o material, remova nomes, telefones e informações confidenciais.
+
+## Limites
+
+- **Uma diferença nem sempre é um erro.** O guia também pode estar desatualizado.
+- **A marca não recebe nota.** Uma amostra de poucas peças não sustenta uma porcentagem.
+- **A análise se restringe ao que foi publicado.** O cumprimento da promessa na loja ou no atendimento presencial fica fora do alcance.
+- **As decisões são suas.** A skill não altera nada por conta própria.
 
 ## Instalação
 
 ### No aplicativo Claude, sem terminal
 
-1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
-2. Abra a pasta `skills` e compacte a pasta `symbolon` que está dentro dela.
-3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
-4. Abra uma conversa, conte o que a marca diz ser e cole as peças.
+1. Nesta página, clique em **Code** e em **Download ZIP**. Descompacte o arquivo.
+2. Abra a pasta `skills` e compacte a pasta `symbolon`, que está dentro dela.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin** e envie o arquivo compactado. Se o menu exibir **Customize**, acesse Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Inicie uma conversa, informe como a marca se define e cole as peças.
 
-A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+A execução de código precisa estar ativada nas configurações. Se o menu for diferente, consulte a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### No Claude Code
 
@@ -83,29 +79,33 @@ A execução de código precisa estar ligada nas configurações. Se o menu esti
 npx skills add diegodcisaac/symbolon -g
 ```
 
-Precisa do [Node.js](https://nodejs.org) 22.20 ou mais novo. O `-g` instala para todos os seus projetos.
+Requer [Node.js](https://nodejs.org) 22.20 ou superior. A opção `-g` instala a skill para todos os projetos.
 
-## Quando usar outra
+## Skills relacionadas
 
-| Você quer | Use |
+| Objetivo | Skill |
 |---|---|
-| Comparar várias peças com o que a marca diz ser | Esta |
-| Tirar a cara de IA de um texto | [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) |
+| Comparar um conjunto de peças com o posicionamento da marca | Sýmbolon |
+| Eliminar marcas de texto gerado por IA | [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) |
 | Avaliar uma ideia ou uma peça | [strategy-evaluating-creative](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/SKILL.md) |
-| Decidir o que a marca deve mostrar | [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills) |
-| Escolher os temas da marca | [Ethos](https://github.com/diegodcisaac/Ethos) |
+| Definir o que a marca deve mostrar | [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills) |
+| Definir os territórios da marca | [Ethos](https://github.com/diegodcisaac/Ethos) |
+
+## Origem do nome
+
+Na Grécia antiga, duas pessoas partiam um osso ou uma moeda, e cada uma guardava a sua metade. No reencontro, a união das metades comprovava o acordo. Aqui, uma metade é o que a marca definiu ser, e a outra é o que ela publica. A aplicação a marcas é interpretação nossa.
 
 ## Créditos
 
-O método vem da [egm-drift-report](https://github.com/google/elephant-goldfish-model/blob/b60338cdfbccfd2783ada25473513f3b2a20ac5f/skills/egm-drift-report/SKILL.md), do Google, que confere se um programa ainda corresponde aos documentos que o descrevem. O que ficou e o que mudou está em [CREDITOS.md](CREDITOS.md).
+O método vem da [egm-drift-report](https://github.com/google/elephant-goldfish-model/blob/b60338cdfbccfd2783ada25473513f3b2a20ac5f/skills/egm-drift-report/SKILL.md), do Google, que verifica se um programa ainda corresponde aos documentos que o descrevem. O arquivo [CREDITOS.md](CREDITOS.md) registra o que foi mantido e o que mudou.
 
-Encontrou um erro? [Abra uma issue](https://github.com/diegodcisaac/symbolon/issues). As mudanças estão no [histórico de versões](CHANGELOG.md).
+Para apontar um erro, [abra uma issue](https://github.com/diegodcisaac/symbolon/issues). As mudanças estão no [histórico de versões](CHANGELOG.md).
 
 ## Autor
 
 <img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
+[Diego Isaac](https://diegoisaac.com.br) é estrategista de marcas e desenvolve skills de IA para estratégia, marca e comunicação. A Chocolat, sua assistente pessoal de IA, colaborou no projeto e aparece nas imagens desta página.
 
 ## Licença
 

@@ -1,6 +1,6 @@
 # Exemplo: móveis restaurados, com guia
 
-A marca, o guia e as peças são inventados. O exemplo mostra uma exceção registrada que explica uma parte da diferença, e não toda.
+A marca, o guia e as peças são fictícios. O exemplo mostra uma exceção registrada que explica apenas parte da diferença.
 
 ## O material
 

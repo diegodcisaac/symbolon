@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Compare o que a sua marca diz ser com o que ela publica, veja onde os dois não combinam e decida o que fazer.",
-    "version": "0.1.0"
+    "description": "Compare o posicionamento da marca com o que ela publica, identifique os desvios e decida o tratamento de cada um.",
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "symbolon",
       "source": "./",
-      "description": "Compare o que a sua marca diz ser com o que ela publica, veja onde os dois não combinam e decida o que fazer.",
-      "version": "0.1.0",
+      "description": "Compare o posicionamento da marca com o que ela publica, identifique os desvios e decida o tratamento de cada um.",
+      "version": "0.1.1",
       "author": {
         "name": "Diego Isaac"
       },

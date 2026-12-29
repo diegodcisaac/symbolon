@@ -1,10 +1,10 @@
-# Do que a marca diz ao que dá para conferir
+# Do que a marca diz ao que é verificável
 
 ## A pergunta que resolve
 
-Para cada frase do combinado, pergunte: **que trecho de uma peça me faria dizer "aqui cumpriu" ou "aqui não"?** Se nenhum trecho serviria, a frase ainda não dá para conferir.
+Para cada frase do combinado, pergunte: **que trecho de uma peça me faria dizer "aqui cumpriu" ou "aqui não"?** Se nenhum trecho serviria, a frase ainda não é verificável.
 
-| A marca diz | Ainda é vago porque | Dá para conferir |
+| A marca diz | Ainda é vago porque | Versão verificável |
 | --- | --- | --- |
 | "Somos próximos" | Cada um entende de um jeito | Respondemos à pergunta que a pessoa fez, sem texto pronto |
 | "Somos premium" | Pode ser preço, material ou jeito de falar | Nunca anunciamos desconto |
@@ -19,7 +19,7 @@ O que continuar vago vai para "não deu para conferir". Não force um item.
 
 - Copie o trecho e diga onde está: página, linha ou título.
 - Separe o que é compromisso ("nunca usamos urgência") do que é desejo ("queremos ser referência"). Desejo não se cobra de peça.
-- Se há mais de um documento, vale o mais novo que a pessoa confirmar. Se dois se contradizem, mostre a contradição antes de comparar: o problema está no combinado, e não nas peças.
+- Se há mais de um documento, vale o mais novo que a pessoa confirmar. Se dois se contradizem, mostre a contradição antes de comparar: o problema está no combinado.
 - Anote a data. Sem data, pergunte se ele ainda vale.
 - Procure exceções e notas de decisão. Leia até onde cada uma vai: canal, produto, período.
 

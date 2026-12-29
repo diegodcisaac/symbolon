@@ -1,8 +1,8 @@
 # Exemplo: uma academia sem guia
 
-O caso, as peças e as falas são inventados.
+O caso, as peças e as falas são fictícios.
 
-## O que a dona trouxe
+## O material enviado pela dona
 
 > "A Passo é para quem nunca se deu bem em academia. Queria saber se é isso que a gente está mostrando."
 
