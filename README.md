@@ -86,7 +86,7 @@ Requer [Node.js](https://nodejs.org) 22.20 ou superior. A opção `-g` instala a
 | Objetivo | Skill |
 |---|---|
 | Comparar um conjunto de peças com o posicionamento da marca | Sýmbolon |
-| Eliminar marcas de texto gerado por IA | [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) |
+| Eliminar marcas de texto gerado por IA | [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand) |
 | Avaliar uma ideia ou uma peça | [strategy-evaluating-creative](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/SKILL.md) |
 | Definir o que a marca deve mostrar | [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills) |
 | Definir os territórios da marca | [Ethos](https://github.com/diegodcisaac/Ethos) |
