@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Sýmbolon and the sentence: AI compares what a brand says it is with what it publishes and shows the differences. On the right, Chocolat the bear sits holding the two halves of a broken clay disc, with a red ribbon on the floor">
+</picture>
+
 # Sýmbolon: what a brand says and what it publishes
 
 **Compare what your brand says it is with what it publishes, see where the two don't match, and decide what to do.**
@@ -18,6 +23,8 @@ In ancient Greece, two people would break a bone or a coin and each keep a half.
 - It does not score the brand.
 - It does not know whether the brand keeps its promise. It reads what was published.
 - It does not change anything on its own.
+
+<img src="assets/chocolat-cena.jpg" alt="Chocolat sits holding a clay disc with its two halves joined and tied with a red ribbon. On the left, five broken colored discs on the floor">
 
 Examples, in Portuguese: [a gym with no guide](skills/symbolon/exemplos/academia-sem-guia.md) and [restored furniture, with a guide](skills/symbolon/exemplos/moveis-com-guia.md).
 
@@ -40,4 +47,4 @@ npx skills add diegodcisaac/symbolon -g
 
 ## Credits, author and licence
 
-The method comes from Google's [egm-drift-report](https://github.com/google/elephant-goldfish-model/blob/b60338cdfbccfd2783ada25473513f3b2a20ac5f/skills/egm-drift-report/SKILL.md), which checks code against its design documents. Details in [CREDITOS.md](CREDITOS.md) (Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE), with the adapted part under [Apache 2.0](skills/symbolon/licencas/apache-2.0.txt).
+The method comes from Google's [egm-drift-report](https://github.com/google/elephant-goldfish-model/blob/b60338cdfbccfd2783ada25473513f3b2a20ac5f/skills/egm-drift-report/SKILL.md), which checks code against its design documents. Details in [CREDITOS.md](CREDITOS.md) (Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE), with the adapted part under [Apache 2.0](skills/symbolon/licencas/apache-2.0.txt).

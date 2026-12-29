@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Sýmbolon e a frase: A IA compara o que a marca diz ser com o que ela publica e mostra as diferenças. À direita, a ursa Chocolat, sentada, segura as duas metades de um disco de argila quebrado, com uma fita vermelha no chão">
+</picture>
+
 # Sýmbolon: o que a marca diz e o que ela publica
 
 **Compare o que a sua marca diz ser com o que ela publica, veja onde os dois não combinam e decida o que fazer.**
@@ -38,6 +43,8 @@ A dona de uma academia diz que ela é "para quem nunca se deu bem em academia". 
 Essa foi a primeira diferença da lista, porque aconteceu com a pessoa para quem a academia existe. Leia [o caso inteiro](skills/symbolon/exemplos/academia-sem-guia.md), com as decisões da dona, ou [um caso com guia](skills/symbolon/exemplos/moveis-com-guia.md), em que uma das diferenças era de propósito.
 
 ## O que você recebe
+
+<img src="assets/chocolat-cena.jpg" alt="Chocolat, sentada, segura um disco de argila com as duas metades juntas, amarradas por uma fita vermelha. À esquerda, cinco discos coloridos partidos no chão">
 
 1. As diferenças, da mais importante para a menos, com o trecho dos dois lados.
 2. O tipo de cada uma: algo que falta, que contraria, que sobra ou duas peças que se desencontram.
@@ -96,7 +103,9 @@ Encontrou um erro? [Abra uma issue](https://github.com/diegodcisaac/symbolon/iss
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
