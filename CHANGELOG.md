@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.3.0
+
+- Os critérios das três leituras passam de seis para oito, em três grupos: a marca, a promessa e o efeito no mundo.
+- Entram Utilidade e Palavra cumprida. O antigo Discurso comercial se divide em Diferença e Palavra cumprida.
+- Cada critério diz em que avaliação conhecida se inspira, e a skill explica por que o resultado não equivale ao delas.
+
 ## 0.2.0
 
 - Novo caminho, com três leituras: o que a marca diz, o que comprova e o que as pessoas percebem nas redes.

@@ -50,7 +50,7 @@ De oito a doze peças, de canais diferentes, já formam uma boa amostra. Antes d
 
 ## Três leituras
 
-A partir da versão 0.2.0, a skill também compara o que a marca diz com o que ela comprova e com o que as pessoas contam nas redes. São seis critérios: propósito, sustentabilidade, inclusão, discurso comercial, trato com as pessoas e jeito de falar. Cole os comentários ou use um agente com acesso à busca e peça:
+A partir da versão 0.2.0, a skill também compara o que a marca diz com o que ela comprova e com o que as pessoas contam nas redes. São oito critérios: utilidade, diferença, jeito de falar, palavra cumprida, trato com as pessoas, propósito, sustentabilidade e inclusão. Cole os comentários ou use um agente com acesso à busca e peça:
 
 - "O que falam da minha marca bate com o que ela diz?"
 - "O nosso discurso de sustentabilidade se sustenta?"

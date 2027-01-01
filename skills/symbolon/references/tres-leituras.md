@@ -4,18 +4,39 @@ Use quando a pessoa quiser saber se acreditam na marca, o que falam dela nas red
 
 Aqui o combinado é o que a marca promete em público. O que se confere são as provas e os relatos.
 
-## Os seis critérios
+## Os oito critérios
 
 Use os que a marca menciona e os que a pessoa pedir. Critério sem material fica como "não lido".
 
 | Critério | O que a marca diz | O que comprova | O que as pessoas percebem |
 | --- | --- | --- | --- |
+| **A marca** | | | |
+| **Utilidade** | Diz que necessidade resolve, e de quem? | Há sinal de uso real, com número e data? | Contam que ela resolve essa necessidade? |
+| **Diferença** | A vantagem prometida só cabe nesta marca? | Dá para conferir a vantagem fora do anúncio? | Quem compara com concorrentes confirma? |
+| **Jeito de falar** | Os textos têm um jeito próprio? | O mesmo jeito aparece no site, no comunicado e nas redes? | Respondem a esse jeito, repetem ou brincam? |
+| **A promessa** | | | |
+| **Palavra cumprida** | A promessa a quem compra é clara o bastante para conferir? | Há dado, regra publicada ou avaliação de fora que mostre a entrega? | Quem comprou conta que recebeu o prometido? |
+| **Trato com as pessoas** | Diz como trata clientes e trabalhadores? | Há dado, avaliação independente ou decisão oficial? | Clientes e trabalhadores contam a mesma história? |
+| **O efeito no mundo** | | | |
 | **Propósito** | Diz o que faz, e para quem, além de vender? | Há resultado com número, data e fonte? | Falam desse efeito por conta própria? |
 | **Sustentabilidade** | Há meta ou ação com número e prazo? | O resultado publicado alcançou a meta? | Reconhecem esse cuidado? |
 | **Inclusão** | Diz quem inclui e o que muda para essa pessoa? | Há número antes e depois, com data? | Essas pessoas se dizem incluídas? |
-| **Discurso comercial** | A vantagem prometida só cabe nesta marca? | Dá para conferir a vantagem fora do anúncio? | Quem compra confirma? |
-| **Trato com as pessoas** | Diz como trata clientes e trabalhadores? | Há dado, avaliação independente ou decisão oficial? | Clientes e trabalhadores contam a mesma história? |
-| **Jeito de falar** | Os textos têm um jeito próprio? | O mesmo jeito aparece no site, no comunicado e nas redes? | Respondem a esse jeito, repetem ou brincam? |
+
+Problema com pedido, cobrança ou reembolso entra em Palavra cumprida. O modo de tratar clientes e trabalhadores entra em Trato com as pessoas. Cada comentário entra em um critério só.
+
+### De onde vêm
+
+As perguntas são desta skill. Elas se inspiram em avaliações conhecidas de marca e de reputação:
+
+- **Utilidade e Diferença:** Kantar BrandZ e BAV, que medem relevância e diferença. A Interbrand também mede diferença.
+- **Jeito de falar:** Interbrand (coerência) e Ehrenberg-Bass (sinais que lembram uma só marca).
+- **Palavra cumprida:** Interbrand (confiança) e o estudo de autenticidade de Morhart e colegas, de 2015 (credibilidade).
+- **Trato com as pessoas:** RepTrak (ambiente de trabalho e conduta).
+- **Propósito:** Interbrand (direção) e RepTrak (cidadania).
+- **Sustentabilidade:** RepTrak (cidadania) e as regras do Conar para alegações ambientais.
+- **Inclusão:** Índice de Inclusão de Marcas da Kantar.
+
+Essas avaliações dependem de pesquisa com muitas pessoas e, em alguns casos, de dados financeiros. O resultado daqui não equivale ao delas. Ele não diz quanto a marca vale, quantas pessoas a conhecem nem o que a maioria pensa.
 
 ## Como responder a cada leitura
 

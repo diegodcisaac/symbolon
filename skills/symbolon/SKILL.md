@@ -17,7 +17,7 @@ description: >-
 license: MIT AND Apache-2.0
 metadata:
   author: Diego Isaac
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Sýmbolon: o que a marca diz e o que ela publica

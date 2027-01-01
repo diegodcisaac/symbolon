@@ -52,7 +52,7 @@ Eight to twelve pieces, from different channels, already make a good sample. Bef
 
 ## Three readings
 
-From version 0.2.0, the skill also compares what the brand says with what it proves and with what people report on social media. There are six criteria: purpose, sustainability, inclusion, commercial claims, treatment of people and way of speaking. Paste the comments, or use an agent with search access, and ask:
+From version 0.2.0, the skill also compares what the brand says with what it proves and with what people report on social media. There are eight criteria: usefulness, difference, way of speaking, kept promises, treatment of people, purpose, sustainability and inclusion. Paste the comments, or use an agent with search access, and ask:
 
 - "Does what people say about my brand match what it says?"
 - "Does our sustainability message hold up?"
