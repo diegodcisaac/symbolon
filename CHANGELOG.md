@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.4.0
+
+- Novo caminho: diagnóstico da própria empresa, com nove frentes de investigação, registro de cada prova, grau de certeza e parecer final (`references/diagnostico.md`).
+- A skill pede dados internos, avisa para não enviar dados pessoais e separa o que veio de dentro do que é público.
+- Nas três leituras, "comprova" passa a ter seis respostas com nome, no lugar de três.
+
 ## 0.3.0
 
 - Os critérios das três leituras passam de seis para oito, em três grupos: a marca, a promessa e o efeito no mundo.

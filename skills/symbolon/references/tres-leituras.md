@@ -41,7 +41,7 @@ Essas avaliações dependem de pesquisa com muitas pessoas e, em alguns casos, d
 ## Como responder a cada leitura
 
 - **Diz:** específico, geral ou não achado.
-- **Comprova:** alcança o prometido, parcial ou não achado. Resultado abaixo da meta é parcial. Se o dado vem só da própria empresa, diga.
+- **Comprova:** fonte de fora contradiz, provas nos dois sentidos, fonte de fora confirma, só a empresa afirma, resultado parcial ou não achamos prova. Se couber mais de uma, vale a primeira. As definições estão em `diagnostico.md`.
 - **Percebem:** confirma, divide, contesta ou ninguém comenta.
 
 "Não achado" quer dizer que houve busca. "Não lido" quer dizer que não houve. Nunca troque um pelo outro. Não some as respostas nem dê nota à marca.
@@ -98,7 +98,7 @@ Algo que a marca comprova, que importa para alguém e que quase não aparece no 
 
 O caso é fictício. Uma academia escreve no site: "Ninguém fica sozinho no primeiro dia."
 
-- **Comprova:** o site diz que há um professor por turno. Não há dado sobre o primeiro dia. Parcial.
+- **Comprova:** o site diz que há um professor por turno. Não há dado de fora sobre o primeiro dia. Só a empresa afirma.
 - **Percebem:** de 24 comentários lidos, 6 falam do começo. Quatro contam que ficaram perdidos, e dois elogiam o professor da manhã. Divide.
 - **Tensão, como pista:** "Quem começa precisa de ajuda e tem vergonha de pedir." Um dos relatos diz: "fiquei fingindo que estava no celular até alguém aparecer".
 - **Quem discorda:** os dois elogios são do mesmo horário. Pode ser um problema de turno.

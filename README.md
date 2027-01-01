@@ -55,13 +55,24 @@ A partir da versão 0.2.0, a skill também compara o que a marca diz com o que e
 - "O que falam da minha marca bate com o que ela diz?"
 - "O nosso discurso de sustentabilidade se sustenta?"
 
-A resposta mostra as tensões que têm prova dos dois lados e o que falta para confirmar cada uma. Este caminho foi testado em uma marca e ainda pode mudar.
+A resposta mostra as tensões que têm prova dos dois lados e o que falta para confirmar cada uma.
+
+## Diagnóstico da própria empresa
+
+A partir da versão 0.4.0, a skill também faz um diagnóstico para quem quer examinar a própria empresa. Ela pede os dados internos que você puder mostrar, procura o que é público e entrega um parecer com conclusão, fontes, grau de certeza, resposta da empresa e o que não deu para verificar. Peça:
+
+- "Faz um diagnóstico da nossa marca. O que prometemos se sustenta?"
+- "Estes são os nossos dados de entrega e de devolução. Combinam com o site?"
+
+O parecer separa o que veio de dentro do que qualquer pessoa pode conferir, e não suaviza o resultado. Envie só totais e tabelas, sem dados pessoais de clientes ou de funcionários.
+
+O método foi testado em 20 marcas, só com informação pública. Três avaliadores de IA classificaram separadamente as provas de 18 delas e deram a mesma resposta em 105 de 144 casos. Por isso, trate a classificação como ponto de partida e leia as provas. O uso com dados internos ainda não foi testado.
 
 ## Limites
 
 - **Uma diferença nem sempre é um erro.** O guia também pode estar desatualizado.
 - **A marca não recebe nota.** Uma amostra de poucas peças não sustenta uma porcentagem.
-- **A análise se restringe ao que foi publicado.** O cumprimento da promessa na loja ou no atendimento presencial fica fora do alcance. Comentários nas redes contam experiências e não medem a opinião de todos.
+- **A análise se restringe ao que foi publicado e ao que você enviar.** O cumprimento da promessa na loja ou no atendimento presencial fica fora do alcance. Comentários nas redes contam experiências e não medem a opinião de todos.
 - **As decisões são suas.** A skill não altera nada por conta própria.
 
 ## Instalação

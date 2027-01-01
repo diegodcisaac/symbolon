@@ -57,13 +57,24 @@ From version 0.2.0, the skill also compares what the brand says with what it pro
 - "Does what people say about my brand match what it says?"
 - "Does our sustainability message hold up?"
 
-The answer shows the tensions supported by evidence on both sides and what is missing to confirm each one. This path was tested on one brand and may still change.
+The answer shows the tensions supported by evidence on both sides and what is missing to confirm each one.
+
+## Diagnosis of your own company
+
+From version 0.4.0, the skill also runs a diagnosis for people who want to examine their own company. It asks for the internal data you can show, looks for what is public and delivers a written assessment with a conclusion, sources, degree of certainty, the company's response and what could not be verified. Ask:
+
+- "Run a diagnosis of our brand. Does what we promise hold up?"
+- "This is our delivery and returns data. Does it match the website?"
+
+The assessment separates what came from inside the company from what anyone can check, and it does not soften the result. Send only totals and tables, with no personal data about customers or employees.
+
+The method was tested on 20 brands, using public information only. Three AI evaluators separately classified the evidence for 18 of them and gave the same answer in 105 of 144 cases. Treat the classification as a starting point and read the evidence. Use with internal data has not been tested yet.
 
 ## Limits
 
 - **A difference is not always an error.** The guide may also be out of date.
 - **The brand does not receive a score.** A sample of a few pieces does not support a percentage.
-- **The analysis is restricted to what was published.** Whether the promise is kept in the store or in face-to-face service is beyond its reach. Social media comments report experiences and do not measure what everyone thinks.
+- **The analysis is restricted to what was published and what you send.** Whether the promise is kept in the store or in face-to-face service is beyond its reach. Social media comments report experiences and do not measure what everyone thinks.
 - **The decisions are yours.** The skill does not change anything on its own.
 
 ## Installation
