@@ -50,11 +50,20 @@ State how the brand defines itself, paste the pieces and adapt one of these requ
 
 Eight to twelve pieces, from different channels, already make a good sample. Before you send the material, remove names, phone numbers and confidential information.
 
+## Three readings
+
+From version 0.2.0, the skill also compares what the brand says with what it proves and with what people report on social media. There are six criteria: purpose, sustainability, inclusion, commercial claims, treatment of people and way of speaking. Paste the comments, or use an agent with search access, and ask:
+
+- "Does what people say about my brand match what it says?"
+- "Does our sustainability message hold up?"
+
+The answer shows the tensions supported by evidence on both sides and what is missing to confirm each one. This path was tested on one brand and may still change.
+
 ## Limits
 
 - **A difference is not always an error.** The guide may also be out of date.
 - **The brand does not receive a score.** A sample of a few pieces does not support a percentage.
-- **The analysis is restricted to what was published.** Whether the promise is kept in the store or in face-to-face service is beyond its reach.
+- **The analysis is restricted to what was published.** Whether the promise is kept in the store or in face-to-face service is beyond its reach. Social media comments report experiences and do not measure what everyone thinks.
 - **The decisions are yours.** The skill does not change anything on its own.
 
 ## Installation

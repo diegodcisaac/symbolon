@@ -48,11 +48,20 @@ Informe como a marca se define, cole as peças e adapte um destes pedidos:
 
 De oito a doze peças, de canais diferentes, já formam uma boa amostra. Antes de enviar o material, remova nomes, telefones e informações confidenciais.
 
+## Três leituras
+
+A partir da versão 0.2.0, a skill também compara o que a marca diz com o que ela comprova e com o que as pessoas contam nas redes. São seis critérios: propósito, sustentabilidade, inclusão, discurso comercial, trato com as pessoas e jeito de falar. Cole os comentários ou use um agente com acesso à busca e peça:
+
+- "O que falam da minha marca bate com o que ela diz?"
+- "O nosso discurso de sustentabilidade se sustenta?"
+
+A resposta mostra as tensões que têm prova dos dois lados e o que falta para confirmar cada uma. Este caminho foi testado em uma marca e ainda pode mudar.
+
 ## Limites
 
 - **Uma diferença nem sempre é um erro.** O guia também pode estar desatualizado.
 - **A marca não recebe nota.** Uma amostra de poucas peças não sustenta uma porcentagem.
-- **A análise se restringe ao que foi publicado.** O cumprimento da promessa na loja ou no atendimento presencial fica fora do alcance.
+- **A análise se restringe ao que foi publicado.** O cumprimento da promessa na loja ou no atendimento presencial fica fora do alcance. Comentários nas redes contam experiências e não medem a opinião de todos.
 - **As decisões são suas.** A skill não altera nada por conta própria.
 
 ## Instalação
